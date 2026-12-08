@@ -1,4 +1,4 @@
-import math
+import math#issue対応済み
 import os
 import random
 import sys
